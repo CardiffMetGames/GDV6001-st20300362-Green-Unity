@@ -1,5 +1,7 @@
 Library\Bee\artifacts\mvdfrm\Unity.Burst.Editor.ref.dll_E2F92DAB6C167CC9.mvfrm
 Library\Bee\artifacts\mvdfrm\Unity.Mathematics.Editor.ref.dll_9A20CFD48BC11F43.mvfrm
+Library\Bee\artifacts\mvdfrm\Unity.Postprocessing.Editor.ref.dll_1C9CD17610FFA3F0.mvfrm
+Library\Bee\artifacts\mvdfrm\Unity.Postprocessing.Runtime.ref.dll_3152B6A9836FBF3B.mvfrm
 Library\Bee\artifacts\mvdfrm\Unity.RenderPipelines.Core.Editor.Shared.ref.dll_FAA396FB17B8C1A8.mvfrm
 Library\Bee\artifacts\mvdfrm\Unity.RenderPipelines.Core.Editor.ref.dll_46EB9B6930B27991.mvfrm
 Library\Bee\artifacts\mvdfrm\Unity.RenderPipelines.Core.Runtime.Shared.ref.dll_547B576A1A56EABF.mvfrm
@@ -153,6 +155,7 @@ Library\Bee\artifacts\mvdfrm\UnityEditor.WindowsStandalone.Extensions.dll_110B82
 Library\Bee\artifacts\mvdfrm\Unity.Plastic.Antlr3.Runtime.dll_DD74219FEE751F1E.mvfrm
 Library\Bee\artifacts\mvdfrm\Unity.Plastic.Newtonsoft.Json.dll_A51BAD6427AE4537.mvfrm
 Library\Bee\artifacts\mvdfrm\Unity.Collections.LowLevel.ILSupport.dll_9D5B606A742F0CA3.mvfrm
+Library\Bee\artifacts\mvdfrm\Unity.Cecil.Awesome.dll_5CB01B6E8E03371D.mvfrm
 Library\Bee\artifacts\mvdfrm\UnityPipeline.Microsoft.CodeAnalysis.CSharp.dll_74D83889BA4A0AC7.mvfrm
 Library\Bee\artifacts\mvdfrm\UnityPipeline.Microsoft.CodeAnalysis.dll_10CF7EF82D4070CA.mvfrm
 Library\Bee\artifacts\mvdfrm\UnityPipeline.System.Collections.Immutable.dll_536DD4D895285E2B.mvfrm
