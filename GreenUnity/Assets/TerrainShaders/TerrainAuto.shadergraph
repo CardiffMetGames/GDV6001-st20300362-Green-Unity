@@ -1460,7 +1460,7 @@
     "m_Hidden": false,
     "m_ShaderOutputName": "_Minimum",
     "m_StageCapability": 3,
-    "m_Value": 2.0,
+    "m_Value": 5.0,
     "m_DefaultValue": 0.0,
     "m_Labels": [],
     "m_LiteralMode": false
@@ -1557,7 +1557,7 @@
     "m_Hidden": false,
     "m_ShaderOutputName": "_Maximum",
     "m_StageCapability": 3,
-    "m_Value": 10.0,
+    "m_Value": 15.0,
     "m_DefaultValue": 0.0,
     "m_Labels": [],
     "m_LiteralMode": false

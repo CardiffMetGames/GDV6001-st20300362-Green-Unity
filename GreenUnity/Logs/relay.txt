@@ -1396,3 +1396,84 @@
 [2026-12-10T13:08:23.397Z] [WARN] connection.lost clientId=null
 [2026-12-10T13:08:23.403Z] [WARN] log Client disconnected - sessions will persist until auto-shutdown, reason: Client disconnected
 [2026-12-10T13:08:23.410Z] [INFO] log Auto-shutdown timer started due to client disconnection
+[2026-12-10T14:48:46.798Z] [INFO] relay.startup port=9001 mcpClientPort=9002 editorPid=13968
+[2026-12-10T14:48:46.799Z] [INFO] log === RELAY SERVER STARTED === (unity-ai-relay v1.0.12-build.100)
+[2026-12-10T14:48:46.814Z] [INFO] log TLS trust: NODE_USE_SYSTEM_CA=on systemCAs=131 bundledCAs=118
+[2026-12-10T14:48:46.814Z] [INFO] log Starting relay server...
+[2026-12-10T14:48:46.814Z] [INFO] log Command line arguments: ["bun","B:/~BUN/root/relay_win.exe","--relay","--port","9001","--mcp-client-port","9002","--editor-pid","13968","--shutdown-delay","180","--log-dir","D:\\University\\GDV6001-st20300362-Green-Unity\\GreenUnity\\Logs"]
+[2026-12-10T14:48:46.814Z] [INFO] log Parsed config: {"port":9001,"mcpClientPort":9002,"editorPid":"13968","shutdownDelaySeconds":180}
+[2026-12-10T14:48:46.815Z] [INFO] log Initializing relay components...
+[2026-12-10T14:48:46.815Z] [INFO] log Creating RelayEditor...
+[2026-12-10T14:48:46.822Z] [INFO] log WebSocket server started
+[2026-12-10T14:48:46.823Z] [INFO] log Relay server initialization completed
+[2026-12-10T14:48:46.824Z] [INFO] log MCP Client initialized at port: 9002
+[2026-12-10T14:48:46.827Z] [WARN] log [shell-env] Shell environment did not contain a PATH variable
+[2026-12-10T14:48:46.829Z] [INFO] log Unity MCP Relay server started | Port: 9002 | Endpoints: /mcp/start-server, /mcp/stop-server, /mcp/server-status, /mcp/call-tool
+[2026-12-10T14:48:47.358Z] [INFO] log Unity client connected with ID: editor-13968-u5bc2m (relay 1.0.12-build.100)
+[2026-12-10T14:48:47.359Z] [INFO] connection.established clientId=editor-13968-u5bc2m port=9001
+[2026-12-10T14:49:16.715Z] [DEBUG] log Relay->Editor communication is blocked
+[2026-12-10T14:49:16.715Z] [DEBUG] acp.queue.pause depth=0
+[2026-12-10T14:49:16.716Z] [INFO] log Client disconnected - blocking and caching for recovery
+[2026-12-10T14:49:16.717Z] [WARN] connection.lost clientId=null
+[2026-12-10T14:49:16.717Z] [WARN] log Client disconnected - sessions will persist until auto-shutdown, reason: Client disconnected
+[2026-12-10T14:49:16.732Z] [INFO] log Auto-shutdown timer started due to client disconnection
+[2026-12-10T15:01:27.599Z] [INFO] relay.startup port=9001 mcpClientPort=9002 editorPid=12452
+[2026-12-10T15:01:27.600Z] [INFO] log === RELAY SERVER STARTED === (unity-ai-relay v1.0.12-build.100)
+[2026-12-10T15:01:27.615Z] [INFO] log TLS trust: NODE_USE_SYSTEM_CA=on systemCAs=131 bundledCAs=118
+[2026-12-10T15:01:27.615Z] [INFO] log Starting relay server...
+[2026-12-10T15:01:27.615Z] [INFO] log Command line arguments: ["bun","B:/~BUN/root/relay_win.exe","--relay","--port","9001","--mcp-client-port","9002","--editor-pid","12452","--shutdown-delay","180","--log-dir","D:\\University\\GDV6001-st20300362-Green-Unity\\GreenUnity\\Logs"]
+[2026-12-10T15:01:27.615Z] [INFO] log Parsed config: {"port":9001,"mcpClientPort":9002,"editorPid":"12452","shutdownDelaySeconds":180}
+[2026-12-10T15:01:27.616Z] [INFO] log Initializing relay components...
+[2026-12-10T15:01:27.616Z] [INFO] log Creating RelayEditor...
+[2026-12-10T15:01:27.625Z] [INFO] log WebSocket server started
+[2026-12-10T15:01:27.625Z] [INFO] log Relay server initialization completed
+[2026-12-10T15:01:27.625Z] [INFO] log MCP Client initialized at port: 9002
+[2026-12-10T15:01:27.628Z] [WARN] log [shell-env] Shell environment did not contain a PATH variable
+[2026-12-10T15:01:27.629Z] [INFO] log Unity MCP Relay server started | Port: 9002 | Endpoints: /mcp/start-server, /mcp/stop-server, /mcp/server-status, /mcp/call-tool
+[2026-12-10T15:01:28.235Z] [INFO] log Unity client connected with ID: editor-12452-v4etyz (relay 1.0.12-build.100)
+[2026-12-10T15:01:28.235Z] [INFO] connection.established clientId=editor-12452-v4etyz port=9001
+[2026-12-10T15:01:29.392Z] [DEBUG] message.received type=gateway/providers_request
+[2026-12-10T15:01:29.442Z] [DEBUG] log [cursor] getCursorPostInstall: loginExec command="agent"
+[2026-12-10T15:01:29.538Z] [DEBUG] log [validate] Found Claude CLI at: C:\Users\Rico Barrett\AppData\Roaming\npm\claude.cmd
+[2026-12-10T15:01:29.539Z] [DEBUG] log [provider-version] Failed to get Claude version from C:\Users\Rico Barrett\AppData\Roaming\npm\claude.cmd: SystemError: spawn C:\Users\Rico Barrett\AppData\Roaming\npm\claude.cmd EINVAL
+[2026-12-10T15:01:29.567Z] [DEBUG] log Sent provider versions: 2 providers
+[2026-12-10T15:01:29.567Z] [DEBUG] log [provider-version] Fetched versions: [{"id":"codex","version":"0.9.5","isCustom":true},{"id":"gemini","isCustom":true}]
+[2026-12-10T15:04:45.936Z] [INFO] log Domain reload signal received from client editor-12452-v4etyz
+[2026-12-10T15:04:45.937Z] [DEBUG] log Relay->Editor communication is blocked
+[2026-12-10T15:04:45.937Z] [DEBUG] acp.queue.pause depth=0
+[2026-12-10T15:04:46.162Z] [DEBUG] log Relay->Editor communication is blocked
+[2026-12-10T15:04:46.162Z] [DEBUG] acp.queue.pause depth=0
+[2026-12-10T15:04:46.163Z] [INFO] log Client disconnected - blocking and caching for recovery
+[2026-12-10T15:04:46.163Z] [WARN] connection.lost clientId=null
+[2026-12-10T15:04:46.163Z] [WARN] log Client disconnected - sessions will persist until auto-shutdown, reason: Client disconnected
+[2026-12-10T15:04:46.170Z] [INFO] log Auto-shutdown timer started due to client disconnection
+[2026-12-10T15:04:59.425Z] [DEBUG] log Relay->Editor communication is unblocked
+[2026-12-10T15:04:59.426Z] [INFO] log Unity client connected with ID: editor-12452-tavtug (relay 1.0.12-build.100)
+[2026-12-10T15:04:59.426Z] [INFO] connection.established clientId=editor-12452-tavtug port=9001
+[2026-12-10T15:04:59.802Z] [DEBUG] message.received type=gateway/providers_request
+[2026-12-10T15:04:59.846Z] [DEBUG] log [cursor] getCursorPostInstall: loginExec command="agent"
+[2026-12-10T15:04:59.925Z] [DEBUG] log [validate] Found Claude CLI at: C:\Users\Rico Barrett\AppData\Roaming\npm\claude.cmd
+[2026-12-10T15:04:59.926Z] [DEBUG] log [provider-version] Failed to get Claude version from C:\Users\Rico Barrett\AppData\Roaming\npm\claude.cmd: SystemError: spawn C:\Users\Rico Barrett\AppData\Roaming\npm\claude.cmd EINVAL
+[2026-12-10T15:04:59.964Z] [DEBUG] log [provider-version] Fetched versions: [{"id":"codex","version":"0.9.5","isCustom":true},{"id":"gemini","isCustom":true}]
+[2026-12-10T15:04:59.965Z] [DEBUG] log Sent provider versions: 2 providers
+[2026-12-10T15:07:11.723Z] [INFO] log Domain reload signal received from client editor-12452-tavtug
+[2026-12-10T15:07:11.723Z] [DEBUG] log Relay->Editor communication is blocked
+[2026-12-10T15:07:11.723Z] [DEBUG] acp.queue.pause depth=0
+[2026-12-10T15:07:11.726Z] [DEBUG] log Relay->Editor communication is blocked
+[2026-12-10T15:07:11.726Z] [DEBUG] acp.queue.pause depth=0
+[2026-12-10T15:07:11.726Z] [INFO] log Client disconnected - blocking and caching for recovery
+[2026-12-10T15:07:11.727Z] [WARN] connection.lost clientId=null
+[2026-12-10T15:07:11.727Z] [WARN] log Client disconnected - sessions will persist until auto-shutdown, reason: Client disconnected
+[2026-12-10T15:07:11.727Z] [INFO] log Auto-shutdown timer started due to client disconnection
+[2026-12-10T15:07:21.136Z] [DEBUG] log Relay->Editor communication is unblocked
+[2026-12-10T15:07:21.136Z] [INFO] log Unity client connected with ID: editor-12452-5ptedj (relay 1.0.12-build.100)
+[2026-12-10T15:07:21.137Z] [INFO] connection.established clientId=editor-12452-5ptedj port=9001
+[2026-12-10T15:07:21.354Z] [DEBUG] message.received type=gateway/providers_request
+[2026-12-10T15:07:21.396Z] [DEBUG] log [cursor] getCursorPostInstall: loginExec command="agent"
+[2026-12-10T15:07:21.532Z] [DEBUG] log [validate] Found Claude CLI at: C:\Users\Rico Barrett\AppData\Roaming\npm\claude.cmd
+[2026-12-10T15:07:21.533Z] [DEBUG] log [provider-version] Failed to get Claude version from C:\Users\Rico Barrett\AppData\Roaming\npm\claude.cmd: SystemError: spawn C:\Users\Rico Barrett\AppData\Roaming\npm\claude.cmd EINVAL
+[2026-12-10T15:07:21.621Z] [DEBUG] log [provider-version] Fetched versions: [{"id":"codex","version":"0.9.5","isCustom":true},{"id":"gemini","isCustom":true}]
+[2026-12-10T15:07:21.622Z] [DEBUG] log Sent provider versions: 2 providers
+[2026-12-10T15:07:56.056Z] [INFO] log Shutdown request received from client editor-12452-5ptedj
+[2026-12-10T15:07:56.057Z] [INFO] log Unity client requested immediate shutdown - shutting down now, reason: Shutdown requested by client
+[2026-12-10T15:07:56.057Z] [INFO] log Shutdown: Initiating graceful shutdown: Shutdown requested by client

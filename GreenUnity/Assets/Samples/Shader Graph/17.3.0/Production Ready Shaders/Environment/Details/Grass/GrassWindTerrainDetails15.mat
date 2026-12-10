@@ -74,7 +74,7 @@ Material:
     - _BlendModePreserveSpecular: 1
     - _CastShadows: 0
     - _ClipDistance: 5
-    - _ClipOffset: 60
+    - _ClipOffset: 30
     - _ConservativeDepthOffsetEnable: 0
     - _Cull: 0
     - _CullMode: 2
