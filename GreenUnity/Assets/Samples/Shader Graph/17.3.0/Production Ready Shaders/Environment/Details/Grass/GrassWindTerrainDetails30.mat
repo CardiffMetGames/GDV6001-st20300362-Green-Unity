@@ -74,7 +74,7 @@ Material:
     - _BlendModePreserveSpecular: 1
     - _CastShadows: 0
     - _ClipDistance: 5
-    - _ClipOffset: 30
+    - _ClipOffset: 120
     - _ConservativeDepthOffsetEnable: 0
     - _Cull: 0
     - _CullMode: 2
@@ -85,6 +85,7 @@ Material:
     - _DoubleSidedNormalMode: 2
     - _DstBlend: 0
     - _DstBlend2: 0
+    - _DstBlendAlpha: 0
     - _EnableBlendModePreserveSpecularLighting: 1
     - _EnableFogOnTransparent: 1
     - _ExcludeFromTUAndAA: 0
@@ -104,6 +105,7 @@ Material:
     - _RenderQueueType: 1
     - _RequireSplitLighting: 0
     - _SrcBlend: 1
+    - _SrcBlendAlpha: 1
     - _StencilRef: 0
     - _StencilRefDepth: 8
     - _StencilRefDistortionVec: 4
