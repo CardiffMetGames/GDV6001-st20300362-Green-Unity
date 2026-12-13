@@ -1725,6 +1725,7 @@ m_ResolvedPackages:
     - 1.0.0-pre.1
     - 1.0.0
     - 1.0.1
+    - 1.1.0
     compatible:
     - 0.2.0-exp.2
     - 0.3.0-exp.1
@@ -1740,6 +1741,7 @@ m_ResolvedPackages:
     - 1.0.0-pre.1
     - 1.0.0
     - 1.0.1
+    - 1.1.0
     recommended: 
     deprecated: []
   dependencies:
@@ -2762,6 +2764,8 @@ m_ResolvedPackages:
     - 1.9.12
     - 1.9.13
     - 2.0.0-exp.1
+    - 2.0.0-exp.2
+    - 2.0.0-pre.1
     compatible:
     - 1.9.11
     - 1.9.12
@@ -8681,6 +8685,7 @@ m_ResolvedPackages:
     - 3.0.0-pre.2
     - 3.0.0-pre.3
     - 3.0.0-pre.4
+    - 4.0.0-pre.1
     compatible:
     - 2.1.1
     - 2.1.2
