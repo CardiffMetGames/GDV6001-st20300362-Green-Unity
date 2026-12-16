@@ -556,6 +556,8 @@
 "Assets/Realistic Tree/Demo Scene/Rotate.cs"
 "Assets/Samples/Shader Graph/17.3.0/Common/Scripts/DisableGizmos.cs"
 "Assets/Samples/Shader Graph/17.3.0/Common/Scripts/Rotate.cs"
+"Assets/Scripts/Noise.cs"
+"Assets/Scripts/PlacementEditorWindow.cs"
 "Assets/TutorialInfo/Scripts/Readme.cs"
 -langversion:9.0
 /deterministic

@@ -69,8 +69,8 @@ MonoBehaviour:
     y: 0
     width: 383
     height: 933
-  m_MinSize: {x: 276, y: 76}
-  m_MaxSize: {x: 4001, y: 4026}
+  m_MinSize: {x: 275, y: 50}
+  m_MaxSize: {x: 4000, y: 4000}
   m_ActualView: {fileID: 17}
   m_Panes:
   - {fileID: 17}
@@ -95,8 +95,8 @@ MonoBehaviour:
     y: 0
     width: 237
     height: 685
-  m_MinSize: {x: 201, y: 226}
-  m_MaxSize: {x: 4001, y: 4026}
+  m_MinSize: {x: 200, y: 200}
+  m_MaxSize: {x: 4000, y: 4000}
   m_ActualView: {fileID: 18}
   m_Panes:
   - {fileID: 18}
@@ -5739,7 +5739,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets
+    - Assets/BEDRILL/Lowpoly_Trees_Cartoon_Free/Prefabs
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -5749,7 +5749,7 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 64
   m_LastFolders:
-  - Assets
+  - Assets/BEDRILL/Lowpoly_Trees_Cartoon_Free/Prefabs
   m_LastFoldersGridSize: -1
   m_LastProjectPath: D:\University\GDV6001-st20300362-Green-Unity\GreenUnity
   m_LockTracker:
@@ -5758,16 +5758,18 @@ MonoBehaviour:
   m_FolderTreeState:
     scrollPos: {x: 0, y: 127}
     m_SelectedIDs:
-    - m_Data: 75738
+    - m_Data: 10274838
     m_LastClickedID:
-      m_Data: 75738
+      m_Data: 10274838
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 75738
-    - m_Data: 160604
-    - m_Data: 160606
-    - m_Data: 160608
-    - m_Data: 160610
+    - m_Data: 75752
+    - m_Data: 160696
+    - m_Data: 160698
+    - m_Data: 160700
+    - m_Data: 160702
+    - m_Data: 10274822
+    - m_Data: 10274854
     - m_Data: 1000000000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
@@ -5801,11 +5803,11 @@ MonoBehaviour:
       m_Data: 0
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 75738
-    - m_Data: 160604
-    - m_Data: 160606
-    - m_Data: 160608
-    - m_Data: 160610
+    - m_Data: 75752
+    - m_Data: 160696
+    - m_Data: 160698
+    - m_Data: 160700
+    - m_Data: 160702
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -5832,9 +5834,8 @@ MonoBehaviour:
       m_Icon: {fileID: 0}
       m_ResourceFile: 
   m_ListAreaState:
-    m_SelectedInstanceIDs:
-    - m_Data: 158554
-    m_LastClickedInstanceID: 158554
+    m_SelectedInstanceIDs: []
+    m_LastClickedInstanceID: 0
     m_HadKeyboardFocusLastEvent: 1
     m_ExpandedInstanceIDs:
     - m_Data: 154954
@@ -5893,9 +5894,9 @@ MonoBehaviour:
     width: 382
     height: 907
   m_SerializedDataModeController:
-    m_DataMode: 1
-    m_PreferredDataMode: 1
-    m_SupportedDataModes: 010000000200000003000000
+    m_DataMode: 0
+    m_PreferredDataMode: 0
+    m_SupportedDataModes: 
     isAutomatic: 1
   m_ViewDataDictionary: {fileID: 0}
   m_OverlayCanvas:
@@ -5959,13 +5960,11 @@ MonoBehaviour:
   m_SceneHierarchy:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
-      m_SelectedIDs:
-      - m_Data: 158554
+      m_SelectedIDs: []
       m_LastClickedID:
-        m_Data: 158554
+        m_Data: 0
       m_ExpandedIDs:
-      - m_Data: -203922
-      - m_Data: 158576
+      - m_Data: -203954
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -6125,7 +6124,7 @@ MonoBehaviour:
       sizeOverridden: 0
     - dockPosition: 0
       containerId: overlay-toolbar__left
-      displayed: 1
+      displayed: 0
       id: Terrain Tools
       index: 0
       contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
@@ -6460,9 +6459,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: 378.01532, y: 0.91166925, z: 303.18967}
+    m_Target: {x: 693.66327, y: 18.476452, z: 701.63916}
     speed: 2
-    m_Value: {x: 378.01532, y: 0.91166925, z: 303.18967}
+    m_Value: {x: 693.66327, y: 18.476452, z: 701.63916}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -6508,13 +6507,13 @@ MonoBehaviour:
     m_GridAxis: 1
     m_gridOpacity: 0.5
   m_Rotation:
-    m_Target: {x: 0.14602284, y: 0.776722, z: -0.1952777, w: 0.58079416}
+    m_Target: {x: -0.18774156, y: 0.7515174, z: -0.2414406, w: -0.58460975}
     speed: 2
-    m_Value: {x: 0.14601737, y: 0.7766929, z: -0.19527039, w: 0.5807724}
+    m_Value: {x: -0.18809529, y: 0.75060683, z: -0.24114816, w: -0.58571076}
   m_Size:
-    m_Target: 32.81601
+    m_Target: 230.67036
     speed: 2
-    m_Value: 32.81601
+    m_Value: 230.67036
   m_Ortho:
     m_Target: 0
     speed: 2
